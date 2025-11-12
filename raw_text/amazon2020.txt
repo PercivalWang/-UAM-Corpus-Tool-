@@ -1,0 +1,254 @@
+To our shareowners:
+ In Amazon's 1997 letter to shareholders, our first, I talked about our hope to create an "enduring franchise,"
+ one that would reinvent what it means to serve customers by unlocking the internet's power. I noted that
+ Amazon had grown from having 158 employees to 614, and that we had surpassed 1.5 million customer
+ accounts. We had just gone public at a split-adjusted stock price of $1.50 per share. I wrote that it was Day 1.
+ We've come a long way since then, and we are working harder than ever to serve and delight customers.
+ Last year, we hired 500,000 employees and now directly employ 1.3 million people around the world. We have
+ morethan200million Prime membersworldwide. Morethan1.9million small and medium-sized businesses
+ sell in our store, and they make up close to 60% of our retail sales. Customers have connected more than
+ 100 million smart home devices to Alexa. Amazon WebServices serves millions of customers and ended 2020
+ with a $50 billion annualized run rate. In 1997, we hadn't invented Prime, Marketplace, Alexa, or AWS.
+ They weren't even ideas then, and none was preordained. We took great risk with each one and put sweat
+ and ingenuity into each one.
+ Along the way, we've created $1.6 trillion of wealth for shareowners. Who are they? Your Chair is one, and
+ my Amazon shares have made me wealthy. But more than 7/8ths of the shares, representing $1.4 trillion of
+ wealth creation, are owned by others. Who are they? They're pension funds, universities, and 401(k)s, and
+ they're Mary and Larry, who sent me this note out of the blue just as I was sitting down to write this
+ shareholder letter:
+Iamapproachedwithsimilarstoriesallthetime.Iknowpeoplewho'veusedtheirAmazonmoneyfor
+ college,foremergencies,forhouses,forvacations,tostarttheirownbusiness,forcharity-andthelistgoes
+ on.I'mproudof thewealthwe'vecreatedforshareowners.It'ssignificant,anditimprovestheirlives.ButI
+ alsoknowsomethingelse:it'snotthelargestpartof thevaluewe'vecreated.
+ CreateMoreThanYouConsume
+ Ifyouwanttobesuccessfulinbusiness(inlife,actually),youhavetocreatemorethanyouconsume.Your
+ goalshouldbetocreatevalueforeveryoneyouinteractwith.Anybusinessthatdoesn'tcreatevalueforthose
+ ittouches,evenif itappearssuccessfulonthesurface,isn'tlongforthisworld.It'sonthewayout.
+ Rememberthatstockpricesarenotaboutthepast.Theyareapredictionof futurecashflowsdiscounted
+ backtothepresent.Thestockmarketanticipates.I'mgoingtoswitchgearsforamomentandtalkaboutthe
+ past.Howmuchvaluedidwecreateforshareownersin2020?Thisisarelativelyeasyquestiontoanswer
+ becauseaccountingsystemsaresetuptoanswerit.Ournetincomein2020was$21.3billion.If,insteadof
+ beingapubliclytradedcompanywiththousandsofowners,Amazonwereasoleproprietorshipwithasingle
+ owner,that'showmuchtheownerwouldhaveearnedin2020.
+ Howaboutemployees?Thisisalsoareasonablyeasyvaluecreationquestiontoanswerbecausewecanlook
+ atcompensationexpense.Whatisanexpenseforacompanyisincomeforemployees.In2020,employees
+ earned$80billion,plusanother$11billiontoincludebenefitsandvariouspayroll taxes, foratotalof
+ $91billion.
+ Howaboutthird-partysellers?Wehaveaninternalteam(theSellingPartnerServicesteam)thatworksto
+ answerthatquestion.Theyestimatethat, in2020, third-partysellerprofitsfromsellingonAmazonwere
+ between$25billionand$39billion,andtobeconservativehereI'llgowith$25billion.
+ Forcustomers,wehavetobreakitdownintoconsumercustomersandAWScustomers.
+ We'lldoconsumersfirst.Weofferlowprices,vastselection,andfastdelivery,butimagineweignoreallof
+ thatforthepurposeof thisestimateandvalueonlyonething:wesavecustomerstime.
+ Customerscomplete28%ofpurchasesonAmazoninthreeminutesorless,andhalfofallpurchasesare
+ finishedinlessthan15minutes.Comparethattothetypicalshoppingtriptoaphysicalstore-driving,
+ parking,searchingstoreaisles,waitinginthecheckout line, findingyourcar,anddrivinghome.Research
+ suggeststhetypicalphysicalstoretriptakesaboutanhour.IfyouassumethatatypicalAmazonpurchase
+ takes15minutesandthatitsavesyouacoupleof tripstoaphysicalstoreaweek,that'smorethan75
+ hoursayearsaved.That'simportant.We'reallbusyintheearly21stcentury.
+ Sothatwecangetadollarfigure,let'svaluethetimesavingsat$10perhour,whichisconservative.Seventy
+fivehoursmultipliedby$10anhourandsubtractingthecostofPrimegivesyouvaluecreationforeach
+ Primememberofabout$630.Wehave200millionPrimemembers,foratotalin2020of$126billionofvalue
+ creation.
+ AWSischallengingtoestimatebecauseeachcustomer'sworkloadissodifferent,butwe'lldoitanyway,
+ acknowledgingupfrontthattheerrorbarsarehigh.Directcostimprovementsfromoperatinginthecloud
+ versusonpremisesvary,butareasonableestimateis30%.AcrossAWS'sentire2020revenueof$45billion,
+ that30%wouldimplycustomervaluecreationof$19billion(whatwouldhavecostthem$64billionon
+ theirowncost$45billionfromAWS).Thedifficultpartof thisestimationexerciseisthatthedirectcost
+ reductionisthesmallestportionof thecustomerbenefitofmovingtothecloud.Thebiggerbenefitisthe
+ increasedspeedofsoftwaredevelopment-somethingthatcansignificantlyimprovethecustomer's
+ competitivenessandtopline.Wehavenoreasonablewayofestimatingthatportionofcustomervalue
+ excepttosaythat it'salmostcertainlylargerthanthedirectcostsavings.Tobeconservativehere(and
+ rememberingwe'rereallyonlytryingtogetballparkestimates),I'llsayit'sthesameandcallAWScustomer
+ valuecreation$38billionin2020.
+Summarizing:
+ Shareholders $21B
+ Employees $91B
+ 3PSellers $25B
+ Customers $164B
+ Total $301B
+ IfeachgrouphadanincomestatementrepresentingtheirinteractionswithAmazon,thenumbersabove
+ wouldbethe"bottomlines"fromthoseincomestatements.Thesenumbersarepartofthereasonwhypeople
+ workforus,whysellerssellthroughus,andwhycustomersbuyfromus.Wecreatevalueforthem.And
+ thisvaluecreationisnotazero-sumgame.Itisnotjustmovingmoneyfromonepockettoanother.Draw
+ theboxbigaroundallofsociety,andyou'llfindthatinventionistherootofallrealvaluecreation.Andvalue
+ createdisbestthoughtofasametricforinnovation.
+ Ofcourse,ourrelationshipwiththeseconstituenciesandthevaluewecreateisn'texclusivelydollarsand
+ cents.Moneydoesn'ttellthewholestory.Ourrelationshipwithshareholders,forexample,isrelativelysimple.
+ Theyinvestandholdsharesforadurationof theirchoosing.Weprovidedirectiontoshareowners
+ infrequentlyonmatterssuchasannualmeetingsandtherightprocesstovotetheirshares.Andeventhen
+ theycanignorethosedirectionsandjustskipvoting.
+ Ourrelationshipwithemployeesisaverydifferentexample.Wehaveprocessestheyfollowandstandards
+ theymeet.Werequiretrainingandvariouscertifications.Employeeshavetoshowupatappointedtimes.Our
+ interactionswithemployeesaremany,andthey'refine-grained.It'snotjustaboutthepayandthebenefits.
+ It'saboutalltheotherdetailedaspectsof therelationshiptoo.
+ DoesyourChairtakecomfortintheoutcomeof therecentunionvoteinBessemer?No,hedoesn't.Ithink
+ weneedtodoabetterjobforouremployees.Whilethevotingresultswerelopsidedandourdirect
+ relationshipwithemployeesisstrong,it'scleartomethatweneedabettervisionforhowwecreatevaluefor
+ employees-avisionfortheirsuccess.
+ Ifyoureadsomeof thenewsreports,youmightthinkwehavenocareforemployees.Inthosereports,our
+ employeesaresometimesaccusedofbeingdesperatesoulsandtreatedasrobots.That'snotaccurate.They're
+ sophisticatedandthoughtfulpeoplewhohaveoptionsforwheretowork.Whenwesurveyfulfillment
+ centeremployees,94%saytheywouldrecommendAmazontoafriendasaplacetowork.
+ Employeesareabletotakeinformalbreaksthroughouttheirshiftstostretch,getwater,usetherestroom,
+ ortalktoamanager,allwithoutimpactingtheirperformance.Theseinformalworkbreaksareinadditionto
+ the30-minutelunchand30-minutebreakbuiltintotheirnormalschedule.
+ Wedon'tsetunreasonableperformancegoals.Wesetachievableperformancegoalsthattakeintoaccount
+ tenureandactualemployeeperformancedata.Performanceisevaluatedoveralongperiodof timeaswe
+ knowthatavarietyof thingscanimpactperformanceinanygivenweek,day,orhour.Ifemployeesareon
+ tracktomissaperformancetargetoveraperiodof time,theirmanagertalkswiththemandprovides
+ coaching.
+ Coachingisalsoextendedtoemployeeswhoareexcellingandinlineforincreasedresponsibilities.Infact,
+ 82%ofcoachingispositive,providedtoemployeeswhoaremeetingorexceedingexpectations.Weterminate
+ theemploymentof lessthan2.6%ofemployeesduetotheirinabilitytoperformtheirjobs(andthat
+ numberwasevenlowerin2020becauseofoperationalimpactsofCOVID-19).
+ Earth'sBestEmployerandEarth'sSafestPlacetoWork
+ Thefactis,thelargeteamof thousandsofpeoplewholeadoperationsatAmazonhavealwayscareddeeply
+ forourhourlyemployees,andwe'reproudof theworkenvironmentwe'vecreated.We'realsoproudof the
+ factthatAmazonisacompanythatdoesmorethanjustcreatejobsforcomputerscientistsandpeoplewith
+Despite what we've accomplished, it's clear to me that we need a better vision for our employees' success.
+ Wehave always wanted to be Earth's Most Customer-Centric Company. We won't change that. It's what got
+ us here. But I am committing us to an addition. We are going to be Earth's Best Employer and Earth's
+ Safest Place to Work.
+ In my upcoming role as Executive Chair, I'm going to focus on new initiatives. I'm an inventor. It's what I
+ enjoy the most and what I do best. It's where I create the most value. I'm excited to work alongside the large
+ team of passionate people we have in Ops and help invent in this arena of Earth's Best Employer and
+ Earth's Safest Place to Work. On the details, we at Amazon are always flexible, but on matters of vision we
+ are stubborn and relentless. We have never failed when we set our minds to something, and we're not going to
+ fail at this either.
+ Wedive deep into safety issues. For example, about 40% of work-related injuries at Amazon are related to
+ musculoskeletal disorders (MSDs), things like sprains or strains that can be caused by repetitive motions.
+ MSDs are common in the type of work that we do and are more likely to occur during an employee's first
+ six months. We need to invent solutions to reduce MSDs for new employees, many of whom might be
+ working in a physical role for the first time.
+ One such program is WorkingWell- which we launched to 859,000 employees at 350 sites across North
+ America and Europe in 2020- where we coach small groups of employees on body mechanics, proactive
+ wellness, and safety. In addition to reducing workplace injuries, these concepts have a positive impact on
+ regular day-to-day activities outside work.
+ We're developing new automated staffing schedules that use sophisticated algorithms to rotate employees
+ amongjobsthat use different muscle-tendon groups to decrease repetitive motion and help protect employees
+ from MSDrisks. This new technology is central to a job rotation program that we're rolling out throughout
+ 2021.
+ Our increased attention to early MSD prevention is already achieving results. From 2019 to 2020, overall
+ MSDsdecreased by 32%, and MSDs resulting in time away from work decreased by more than half.
+ Weemploy 6,200 safety professionals at Amazon. They use the science of safety to solve complex problems
+ and establish new industry best practices. In 2021, we'll invest more than $300 million into safety projects,
+ including an initial $66 million to create technology that will help prevent collisions of forklifts and other
+ types of industrial vehicles.
+ Whenwelead, others follow. Two and a half years ago, when we set a $15 minimum wage for our hourly
+ employees, we did so because we wanted to lead on wages- not just run with the pack- and because we
+ believed it was the right thing to do. A recent paper by economists at the University of California-Berkeley
+ and Brandeis University analyzed the impact of our decision to raise our minimum starting pay to $15 per
+ hour. Their assessment reflects what we've heard from employees, their families, and the communities they
+ live in.
+ Our increase in starting wage boosted local economies across the country by benefiting not only our own
+ employees but also other workers in the same community. The study showed that our pay raise resulted in a
+ 4.7% increase in the average hourly wage among other employers in the same labor market.
+ And we're not done leading. If we want to be Earth's Best Employer, we shouldn't settle for 94% of
+ employees saying they would recommend Amazon to a friend as a place to work. We have to aim for 100%.
+ And we'll do that by continuing to lead on wages, on benefits, on upskilling opportunities, and in other
+ ways that we will figure out over time.
+ If any shareowners are concerned that Earth's Best Employer and Earth's Safest Place to Work might dilute
+ our focus on Earth's Most Customer-Centric Company, let me set your mind at ease. Think of it this way.
+ If we can operate two businesses as different as consumer ecommerce and AWS, and do both at the highest
+ level, we can certainly do the same with these two vision statements. In fact, I'm confident they will
+ reinforce each other.
+Inanearlierdraftof thisletter,Istartedthissectionwithargumentsandexamplesdesignedtodemonstrate
+ thathuman-inducedclimatechangeisreal.But,bluntly,Ithinkwecanstopsayingthatnow.Youdon't
+ havetosaythatphotosynthesisisreal,ormakethecasethatgravityisreal,orthatwaterboilsat100degrees
+ Celsiusatsealevel.Thesethingsaresimplytrue,asistherealityofclimatechange.
+ Notlongago,mostpeoplebelievedthatitwouldbegoodtoaddressclimatechange,buttheyalsothought
+ itwouldcostalotandwouldthreatenjobs,competitiveness,andeconomicgrowth.Wenowknowbetter.
+ Smartactiononclimatechangewillnotonlystopbadthingsfromhappening,itwillalsomakeour
+ economymoreefficient,helpdrivetechnologicalchange,andreducerisks.Combined,thesecanleadto
+ moreandbetterjobs,healthierandhappierchildren,moreproductiveworkers,andamoreprosperousfuture.
+ Thisdoesn'tmeanitwillbeeasy.Itwon'tbe.Thecomingdecadewillbedecisive.Theeconomyin2030will
+ needtobevastlydifferent fromwhat it istoday,andAmazonplanstobeat theheartof thechange.We
+ launchedTheClimatePledgetogetherwithGlobalOptimisminSeptember2019becausewewantedto
+ helpdrivethispositiverevolution.Weneedtobepartofagrowingteamofcorporationsthatunderstand
+ theimperativesandtheopportunitiesof the21stcentury.
+ Now,lessthantwoyearslater,53companiesrepresentingalmosteverysectorof theeconomyhavesigned
+ TheClimatePledge.SignatoriessuchasBestBuy,IBM,Infosys,Mercedes-Benz,Microsoft,Siemens,and
+ Verizonhavecommittedtoachievenet-zerocarbonintheirworldwidebusinessesby2040,10yearsaheadof
+ theParisAgreement.ThePledgealsorequiresthemtomeasureandreportgreenhousegasemissionsona
+ regularbasis; implementdecarbonizationstrategies throughrealbusinesschangesandinnovations;and
+ neutralizeanyremainingemissionswithadditional,quantifiable, real,permanent,andsociallybeneficial
+ offsets.Credible,qualityoffsetsareprecious,andweshouldreservethemtocompensateforeconomic
+ activitieswherelow-carbonalternativesdon'texist.
+ TheClimatePledgesignatoriesaremakingmeaningful,tangible,andambitiouscommitments.Uberhasa
+ goalofoperatingasazero-emissionplatforminCanada,Europe,andtheU.S.by2030,andHenkelplansto
+ source100%of theelectricityitusesforproductionfromrenewablesources.Amazonismakingprogress
+ towardourowngoalof100%renewableenergyby2025,fiveyearsaheadofourinitial2030target.Amazon
+ isthelargestcorporatebuyerofrenewableenergyintheworld.Wehave62utility-scalewindandsolar
+ projectsand125solarrooftopsonfulfillmentandsortcentersaroundtheglobe.Theseprojectshavethe
+ capacitytogenerateover6.9gigawattsanddelivermorethan20millionmegawatt-hoursofenergyannually.
+ TransportationisamajorcomponentofAmazon'sbusinessoperationsandthetoughestpartofourplan
+ tomeetnet-zerocarbonby2040.Tohelprapidlyacceleratethemarketforelectricvehicletechnology,andto
+ helpallcompaniestransitiontogreenertechnologies,weinvestedmorethan$1billioninRivian-and
+ ordered100,000electricdeliveryvansfromthecompany.We'vealsopartneredwithMahindrainIndiaand
+ Mercedes-BenzinEurope.ThesecustomelectricdeliveryvehiclesfromRivianarealreadyoperational,and
+ theyfirsthittheroadinLosAngelesthispastFebruary.Tenthousandnewvehicleswillbeontheroadas
+ earlyasnextyear,andall100,000vehicleswillbeontheroadby2030-savingmillionsofmetrictonsof
+ carbon.AbigreasonwewantcompaniestojoinTheClimatePledgeistosignal tothemarketplacethat
+ businessesshouldstartinventinganddevelopingnewtechnologiesthatsignatoriesneedtomakegoodon
+ thePledge.Ourpurchaseof100,000Rivianelectricvansisaperfectexample.
+ Tofurtheraccelerateinvestmentinnewtechnologiesneededtobuildazero-carboneconomy,weintroduced
+ theClimatePledgeFundlastJune.Theinvestmentprogramstartedwith$2billiontoinvestinvisionary
+ companiesthataimtofacilitatethetransitiontoalow-carboneconomy.Amazonhasalreadyannounced
+ investments inCarbonCureTechnologies,Pachama,RedwoodMaterials,Rivian,TurntideTechnologies,
+ ZeroAvia,andInfinium-andthesearejustsomeof theinnovativecompanieswehopewillbuildthezero
+carboneconomyof thefuture.
+ Ihavealsopersonallyallocated$10billiontoprovidegrantstohelpcatalyzethesystemicchangewewill
+ needinthecomingdecade.We'llbesupportingleadingscientists,activists,NGOs,environmental justice
+ organizations,andothersworkingtofightclimatechangeandprotectthenaturalworld.Latelastyear,Imade
+totakecollectiveactionfrombigcompanies,smallcompanies,nationstates,globalorganizations,and
+ individuals,andI'mexcitedtobepartof thisjourneyandoptimisticthathumanitycancometogetherto
+ solvethischallenge.
+ DifferentiationisSurvivalandtheUniverseWantsYoutobeTypical
+ ThisismylastannualshareholderletterastheCEOofAmazon,andIhaveonelastthingofutmost
+ importanceIfeelcompelledtoteach.IhopeallAmazonianstakeittoheart.
+ HereisapassagefromRichardDawkins'(extraordinary)bookTheBlindWatchmaker.It'saboutabasic
+ factofbiology.
+ "Stavingoffdeathisathingthatyouhavetoworkat.Lefttoitself-andthatiswhatitiswhenit
+ dies-thebodytendstoreverttoastateofequilibriumwithitsenvironment.Ifyoumeasuresome
+ quantitysuchasthetemperature,theacidity,thewatercontentortheelectricalpotentialinaliving
+ body,youwilltypicallyfindthatitismarkedlydifferentfromthecorrespondingmeasureinthe
+ surroundings.Ourbodies,forinstance,areusuallyhotterthanoursurroundings,andincoldclimates
+ theyhavetoworkhardtomaintainthedifferential.Whenwedietheworkstops,thetemperature
+ differentialstartstodisappear,andweendupthesametemperatureasoursurroundings.Notall
+ animalsworksohardtoavoidcomingintoequilibriumwiththeirsurroundingtemperature,butall
+ animalsdosomecomparablework.Forinstance,inadrycountry,animalsandplantsworkto
+ maintainthefluidcontentoftheircells,workagainstanaturaltendencyforwatertoflowfromthem
+ intothedryoutsideworld.Iftheyfailtheydie.Moregenerally,if livingthingsdidn'tworkactivelyto
+ preventit,theywouldeventuallymergeintotheirsurroundings,andceasetoexistasautonomous
+ beings.Thatiswhathappenswhentheydie."
+ Whilethepassageisnotintendedasametaphor,it'sneverthelessafantasticone,andveryrelevantto
+ Amazon.Iwouldarguethatit'srelevanttoallcompaniesandallinstitutionsandtoeachofourindividual
+ livestoo.Inwhatwaysdoestheworldpullatyouinanattempttomakeyounormal?Howmuchworkdoesit
+ taketomaintainyourdistinctiveness?Tokeepalivethethingorthingsthatmakeyouspecial?
+ Iknowahappilymarriedcouplewhohavearunningjokeintheirrelationship.Notinfrequently,the
+ husbandlooksatthewifewithfauxdistressandsaystoher,"Can'tyoujustbenormal?"Theybothsmile
+ andlaugh,andofcoursethedeeptruthisthatherdistinctivenessissomethinghelovesabouther.But,atthe
+ sametime,it'salsotruethatthingswouldoftenbeeasier-takelessenergy-ifwewerealittlemore
+ normal.
+ Thisphenomenonhappensatallscalelevels.Democraciesarenotnormal.Tyrannyisthehistoricalnorm.If
+ westoppeddoingallof thecontinuoushardworkthatisneededtomaintainourdistinctivenessinthat
+ regard,wewouldquicklycomeintoequilibriumwithtyranny.
+ Weallknowthatdistinctiveness-originality-isvaluable.Wearealltaughtto"beyourself."WhatI'm
+ reallyaskingyoutodoistoembraceandberealisticabouthowmuchenergyittakestomaintainthat
+ distinctiveness.Theworldwantsyoutobetypical-inathousandways,itpullsatyou.Don'tletithappen.
+ Youhavetopayapriceforyourdistinctiveness,andit'sworthit.Thefairytaleversionof"beyourself"isthat
+ allthepainstopsassoonasyouallowyourdistinctivenesstoshine.Thatversionismisleading.Being
+ yourself isworthit,butdon'texpectittobeeasyorfree.You'llhavetoputenergyintoitcontinuously.
+ TheworldwillalwaystrytomakeAmazonmoretypical-tobringusintoequilibriumwithourenvironment.
+ Itwilltakecontinuouseffort,butwecanandmustbebetterthanthat.
+ ***
+ Asalways,Iattachour1997shareholderletter.Itconcludedwiththis:"WeatAmazon.comaregratefulto
+ ourcustomersfortheirbusinessandtrust,toeachotherforourhardwork,andtoourshareholdersfortheir
+ supportandencouragement."Thathasn'tchangedabit.IwanttoespeciallythankAndyJassyforagreeing
+ofhighstandards.IguaranteeyouthatAndywon'tlettheuniversemakeustypical.Hewillmusterthe
+ energyneededtokeepaliveinuswhatmakesusspecial.Thatwon'tbeeasy,butitiscritical.Ialsopredictit
+ willbesatisfyingandoftentimesfun.Thankyou,Andy.
+ Toallofyou:bekind,beoriginal,createmorethanyouconsume,andnever,never,neverlettheuniverse
+ smoothyouintoyoursurroundings.ItremainsDay1.
+ Sincerely,
